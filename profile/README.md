@@ -1,0 +1,27 @@
+# Graphula
+
+Exact geometry for rule engines and piecewise formula graphs.
+
+Graphula parses piecewise rules directly and partitions continuous and categorical input spaces into exact 1D intervals and 2D convex polygons using checked `i128` rational arithmetic, with no grid sampling and no floating-point rounding.
+
+## Repositories
+
+| Repository | Description |
+|---|---|
+| [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) | Zero-dependency Rust core and CLI (`graphula/v1` IR), stdlib Go SDK (`CGO_ENABLED=0`), C/WebAssembly ABI, and optional Python bindings |
+
+## Engineering Defaults
+
+- **Core engines & CLIs**: Rust with zero external dependencies and canonical `--json` / JSONL interfaces.
+- **Primary SDK**: Stdlib-only Go (`CGO_ENABLED=0`).
+- **Cross-language ABI**: C ABI (`include/graphula.h`) and `wasm32` linear-memory exports.
+- **Secondary bindings**: Thin, stdlib-only Python wrappers.
+- **Verification**: Every repository defines one runnable gate (`sh hack/ci.sh`) and requires DCO sign-off (`git commit -s`) on all commits.
+
+## Links
+
+- **Live interactive demos**: [graphula-io.github.io/graphula](https://graphula-io.github.io/graphula/)
+- **Case study**: [Breaking a Pareto Wall](https://github.com/Graphula-io/graphula/blob/main/docs/case-study-pareto-wall.md)
+- **Contributing**: [CONTRIBUTING.md](https://github.com/Graphula-io/graphula/blob/main/CONTRIBUTING.md)
+- **Security**: [SECURITY.md](https://github.com/Graphula-io/graphula/blob/main/SECURITY.md) (Private Vulnerability Reporting enabled)
+- **License**: Apache-2.0
