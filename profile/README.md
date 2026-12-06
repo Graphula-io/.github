@@ -19,6 +19,7 @@ Graphula parses piecewise rules, decision trees, and ML evaluation rubrics direc
 |---|---|
 | [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) | Zero-dependency Rust core and CLI (`graphula/v1` IR), stdlib Go SDK (`CGO_ENABLED=0`), C/WebAssembly ABI, and optional Python bindings (`v0.1.0`) |
 | [`Graphula-io/graphula-ml`](https://github.com/Graphula-io/graphula-ml) | Exact ML/RLVR reward-cliff auditing, axis-aligned decision-tree compilation, boundary mining, and continuous calibration built on public `graphula/v1` (`v0.1.0-alpha.0`) |
+| [`Graphula-io/graphula-examples`](https://github.com/Graphula-io/graphula-examples) | Clean-room synthetic domain packs, CLI walkthroughs, and reproducible showcases built on public `graphula/v1` |
 
 ## Engineering Defaults
 
