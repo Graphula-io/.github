@@ -1,0 +1,48 @@
+{
+  "palette": "spectral-navy",
+  "light_palette": "warm-paper",
+  "hero": {
+    "eyebrow": "GRAPHULA-IO  ·  APACHE-2.0 OPEN SOURCE",
+    "headline": [
+      "Exact geometry for rule engines,",
+      "decision trees, and ML rubrics."
+    ],
+    "subtitle": "Zero-dependency Rust engines and stdlib Go SDKs partitioning continuous and categorical spaces with checked i128 rationals.",
+    "chips": [
+      { "label": "Apache-2.0", "accent": "cyan" },
+      { "label": "Zero-Dep Rust", "accent": "blue" },
+      { "label": "CGO_ENABLED=0 Go", "accent": "teal" }
+    ],
+    "schematic": {
+      "title": "EXACT ENGINE",
+      "left": { "title": "SPECS", "sub": "rules / trees" },
+      "center": { "title": "GRAPHULA", "sub1": "i128 rational", "sub2": "1D / 2D exact" },
+      "right": { "title": "PROOFS", "sub": "exact" },
+      "status": "no grid search  ·  no float drift",
+      "status_accent": "teal",
+      "status_pulse": true
+    }
+  },
+  "cards": [
+    {
+      "slug": "graphula",
+      "eyebrow": "CORE ENGINE  ·  v0.1.0",
+      "title": "Graphula-io/graphula",
+      "url": "https://github.com/Graphula-io/graphula",
+      "accent": "cyan",
+      "lines": "Zero-dependency Rust core, CLI, Go SDK, and C/WASM ABI for exact 1D intervals, 2D polygons, flips, and continuous tuning.",
+      "footer": "RUST · GO · C/WASM · APACHE-2.0"
+    },
+    {
+      "slug": "graphula-ml",
+      "eyebrow": "ML / RLVR BRIDGE  ·  v0.1.0-alpha.0",
+      "title": "Graphula-io/graphula-ml",
+      "url": "https://github.com/Graphula-io/graphula-ml",
+      "accent": "violet",
+      "lines": "Compile RLVR reward rubrics and decision trees to graphula/v1: audit cliffs, mine exact boundaries, and calibrate weights.",
+      "footer": "RUST · GO · PYTHON · APACHE-2.0"
+    }
+  ],
+  "attribution": false,
+  "divider": true
+}
