@@ -1,11 +1,11 @@
 <!-- markframe:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Exact geometry for rule engines, decision trees, and ML rubrics."/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Exact geometry for rule engines, decision trees, and ML rubrics."/></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Graphula-io/graphula"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-graphula-light.svg"/><img src="./assets/card-graphula.svg" width="48.8%" alt="Graphula-io/graphula"/></picture></a>&nbsp;
-  <a href="https://github.com/Graphula-io/graphula-ml"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-graphula-ml-light.svg"/><img src="./assets/card-graphula-ml.svg" width="48.8%" alt="Graphula-io/graphula-ml"/></picture></a>
+  <a href="https://github.com/Graphula-io/graphula"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-graphula.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-graphula-light.svg"/><img src="./assets/card-graphula.svg" width="48.8%" alt="Graphula-io/graphula"/></picture></a>&nbsp;
+  <a href="https://github.com/Graphula-io/graphula-ml"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-graphula-ml.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-graphula-ml-light.svg"/><img src="./assets/card-graphula-ml.svg" width="48.8%" alt="Graphula-io/graphula-ml"/></picture></a>
 </p>
 
 ---
