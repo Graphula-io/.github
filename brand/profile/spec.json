@@ -1,12 +1,21 @@
 {
-  "palette": "spectral-navy",
-  "light_palette": "warm-paper",
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "attribution": false,
+  "divider": true,
   "hero": {
+    "mark": {
+      "svg_file": "../logo-mark.svg",
+      "preserve_colors": true,
+      "full_bleed": true
+    },
+    "wordmark": "Graphula",
     "eyebrow": "GRAPHULA-IO  ·  APACHE-2.0 OPEN SOURCE",
     "headline": [
       "Exact geometry for rule engines,",
-      "decision trees, and ML rubrics."
+      "decision trees & ML rubrics."
     ],
+    "headline_second_accent": "cyan",
     "subtitle": "Zero-dependency Rust engines and stdlib Go SDKs partitioning continuous and categorical spaces with checked i128 rationals.",
     "chips": [
       { "label": "Apache-2.0", "accent": "cyan" },
@@ -18,11 +27,18 @@
       "left": { "title": "SPECS", "sub": "rules / trees" },
       "center": { "title": "GRAPHULA", "sub1": "i128 rational", "sub2": "1D / 2D exact" },
       "right": { "title": "PROOFS", "sub": "exact" },
-      "status": "no grid search  ·  no float drift",
+      "status": "no grid search · no float drift",
       "status_accent": "teal",
       "status_pulse": true
     }
   },
+  "nav": [
+    { "label": "Repositories", "url": "#repositories", "accent": "cyan" },
+    { "label": "Engineering", "url": "#engineering-defaults", "accent": "blue" },
+    { "label": "Links", "url": "#links", "accent": "teal" },
+    { "label": "Live Demos ↗", "url": "https://graphula-io.github.io/graphula/", "accent": "amber" },
+    { "label": "Case Study", "url": "https://github.com/Graphula-io/graphula/blob/main/docs/case-study-pareto-wall.md", "accent": "violet" }
+  ],
   "cards": [
     {
       "slug": "graphula",
@@ -41,8 +57,59 @@
       "accent": "violet",
       "lines": "Compile RLVR reward rubrics and decision trees to graphula/v1: audit cliffs, mine exact boundaries, and calibrate weights.",
       "footer": "RUST · GO · PYTHON · APACHE-2.0"
+    },
+    {
+      "slug": "graphula-examples",
+      "eyebrow": "SHOWCASE PACKS  ·  5 SUITES",
+      "title": "Graphula-io/graphula-examples",
+      "url": "https://github.com/Graphula-io/graphula-examples",
+      "accent": "teal",
+      "lines": "Clean-room synthetic domain packs proving exact cliffs, 83,449-cell 2D tuning, Pareto breaks, and regime shifts.",
+      "footer": "9 GRAPHULA/V1 GRAPHS · APACHE-2.0"
+    },
+    {
+      "slug": "live-demos",
+      "eyebrow": "BROWSER EXPLORER  ·  ZERO CDN",
+      "title": "Interactive Geometry Demos",
+      "url": "https://graphula-io.github.io/graphula/",
+      "accent": "amber",
+      "lines": "Click through 4 zero-CDN interactive outputs: 2D threshold x weight heatmaps, 1D cliffs, 2D polytopes, and Pareto curves.",
+      "footer": "GRAPHULA-IO.GITHUB.IO/GRAPHULA"
     }
   ],
-  "attribution": false,
-  "divider": true
+  "blocks": {
+    "sec-repos": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "repositories",
+      "index": "01",
+      "eyebrow": "OPEN-SOURCE SUITE",
+      "title": "Repositories",
+      "meta": "3 PUBLIC REPOS · APACHE-2.0",
+      "accent": "cyan"
+    },
+    "sec-defaults": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "engineering-defaults",
+      "index": "02",
+      "eyebrow": "TOOLCHAINS & VERIFICATION",
+      "title": "Engineering Defaults",
+      "meta": "RUST · GO · C/WASM · DCO",
+      "accent": "blue"
+    },
+    "sec-links": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "links",
+      "index": "03",
+      "eyebrow": "DOCS & GOVERNANCE",
+      "title": "Links",
+      "meta": "DEMOS · DESIGN · SECURITY",
+      "accent": "teal"
+    }
+  }
 }
