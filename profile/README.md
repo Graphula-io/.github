@@ -22,7 +22,9 @@
 ---
 <!-- markframe:end -->
 
-Graphula parses piecewise rules, decision trees, and ML evaluation rubrics directly and partitions continuous and categorical input spaces into exact 1D intervals and 2D convex polygons using checked `i128` rational arithmetic, with no grid sampling and no floating-point rounding.
+Graphula parses piecewise rules, decision trees, and ML evaluation rubrics directly and partitions continuous and categorical input spaces into exact 1D intervals, 2D convex polygons, and on-demand high-D local cells using checked `i128` rational arithmetic, with no grid sampling and no floating-point rounding.
+
+**Where Graphula fits:** ML and LLMs read raw unstructured text, images, and audio to emit scores and tags; Graphula proves, tunes, and serves the exact policy layer acting on them (including missing/null fields and uncertainty boxes). Start with the hosted **[Use Cases](https://graphula-io.github.io/graphula/#use-cases)**, **[Two Kinds of Messy Data](https://graphula-io.github.io/graphula/#messy-data)**, and **[Problem → Command Cookbook](https://graphula-io.github.io/graphula/#cookbook)**.
 
 <!-- markframe:block:sec-repos:start -->
 <a id="repositories"></a>
@@ -33,8 +35,9 @@ Graphula parses piecewise rules, decision trees, and ML evaluation rubrics direc
 
 | Repository | Description |
 |---|---|
-| [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) | Zero-dependency Rust core and CLI (`graphula/v1` IR), stdlib Go SDK (`CGO_ENABLED=0`), C/WebAssembly ABI, and optional Python bindings (`v0.1.0`) |
-| [`Graphula-io/graphula-ml`](https://github.com/Graphula-io/graphula-ml) | Exact ML/RLVR reward-cliff auditing, axis-aligned decision-tree compilation, boundary mining, and continuous calibration built on public `graphula/v1` (`v0.1.0-alpha.0`) |
+| [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) | Zero-dependency Rust core and CLI (`graphula/v1` IR, 1D/2D exact discretization, continuous tuning, and high-D `local-cell` solid cores), stdlib Go SDK (`CGO_ENABLED=0`), C/WebAssembly ABI, and optional Python bindings (`v0.2.0`) |
+| [`Graphula-io/graphula-lookup`](https://github.com/Graphula-io/graphula-lookup) | Exact rational 2D/conditional-3D lookup, cliff-band ranking, uncertainty-box/hull skipping, and `O(1)` KV-indexed multi-D `molecule-eval` cache built over `graphula/v1` (`v0.1.0-alpha.0`) |
+| [`Graphula-io/graphula-ml`](https://github.com/Graphula-io/graphula-ml) | Exact ML/RLVR reward-cliff auditing, decision-tree/ensemble compilation, zero-Monte-Carlo uncertainty propagation, conformal prediction, boundary mining, and continuous calibration built on public `graphula/v1` (`v0.1.0-alpha.0`) |
 | [`Graphula-io/graphula-examples`](https://github.com/Graphula-io/graphula-examples) | Clean-room synthetic domain packs, CLI walkthroughs, and reproducible showcases built on public `graphula/v1` |
 
 <!-- markframe:block:sec-defaults:start -->
@@ -57,7 +60,7 @@ Graphula parses piecewise rules, decision trees, and ML evaluation rubrics direc
 </p>
 <!-- markframe:block:sec-links:end -->
 
-- **Live interactive demos**: [graphula-io.github.io/graphula](https://graphula-io.github.io/graphula/)
+- **Live interactive demos & guide**: [graphula-io.github.io/graphula](https://graphula-io.github.io/graphula/) ([Use Cases](https://graphula-io.github.io/graphula/#use-cases) · [Messy Data Boundary](https://graphula-io.github.io/graphula/#messy-data) · [Problem → Command Cookbook](https://graphula-io.github.io/graphula/#cookbook))
 - **Case study**: [Breaking a Pareto Wall](https://github.com/Graphula-io/graphula/blob/main/docs/case-study-pareto-wall.md)
 - **Graphula-ML design**: [docs/DESIGN.md](https://github.com/Graphula-io/graphula-ml/blob/main/docs/DESIGN.md)
 - **Contributing**: [CONTRIBUTING.md](https://github.com/Graphula-io/graphula/blob/main/CONTRIBUTING.md)
