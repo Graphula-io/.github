@@ -24,7 +24,7 @@
 
 Graphula parses piecewise rules, decision trees, and ML evaluation rubrics directly and partitions continuous and categorical input spaces into exact 1D intervals, 2D convex polygons, and on-demand high-D local cells using checked `i128` rational arithmetic, with no grid sampling and no floating-point rounding.
 
-**Where Graphula fits:** ML and LLMs read raw unstructured text, images, and audio to emit scores and tags; Graphula proves, tunes, and serves the exact policy layer acting on them (including missing/null fields and uncertainty boxes). Start with the hosted **[Use Cases](https://graphula-io.github.io/graphula/#use-cases)**, **[Two Kinds of Messy Data](https://graphula-io.github.io/graphula/#messy-data)**, and **[Problem → Command Cookbook](https://graphula-io.github.io/graphula/#cookbook)**.
+**Where Graphula fits:** ML and LLMs read raw unstructured text, images, and audio to emit scores and tags; Graphula proves, tunes, and serves the exact policy layer acting on them (including missing/null fields and uncertainty boxes). Start with the **[Interactive 3D Showcase (`3D → 0D` Collapse & Flow Hub)](https://graphula-io.github.io/graphula/showcase.html)**, **[Use Cases](https://graphula-io.github.io/graphula/#use-cases)**, **[Two Kinds of Messy Data](https://graphula-io.github.io/graphula/#messy-data)**, **[Problem → Command Cookbook](https://graphula-io.github.io/graphula/#cookbook)**, and **[Open Core & Premium Plans](https://graphula-io.github.io/graphula/#tiers)**.
 
 <!-- markframe:block:sec-repos:start -->
 <a id="repositories"></a>
@@ -60,7 +60,8 @@ Graphula parses piecewise rules, decision trees, and ML evaluation rubrics direc
 </p>
 <!-- markframe:block:sec-links:end -->
 
-- **Live interactive demos & guide**: [graphula-io.github.io/graphula](https://graphula-io.github.io/graphula/) ([Use Cases](https://graphula-io.github.io/graphula/#use-cases) · [Messy Data Boundary](https://graphula-io.github.io/graphula/#messy-data) · [Problem → Command Cookbook](https://graphula-io.github.io/graphula/#cookbook))
+- **Interactive 3D Showcase**: [graphula-io.github.io/graphula/showcase.html](https://graphula-io.github.io/graphula/showcase.html) (`3D → 2D → 1D → 0D` live collapse, flying polytope flow hub, and Open Core + Premium tiers)
+- **Live demos, guide & plans**: [graphula-io.github.io/graphula](https://graphula-io.github.io/graphula/) ([Use Cases](https://graphula-io.github.io/graphula/#use-cases) · [Messy Data Boundary](https://graphula-io.github.io/graphula/#messy-data) · [Cookbook](https://graphula-io.github.io/graphula/#cookbook) · [Open Core & Premium Plans](https://graphula-io.github.io/graphula/#tiers))
 - **Case study**: [Breaking a Pareto Wall](https://github.com/Graphula-io/graphula/blob/main/docs/case-study-pareto-wall.md)
 - **Graphula-ML design**: [docs/DESIGN.md](https://github.com/Graphula-io/graphula-ml/blob/main/docs/DESIGN.md)
 - **Contributing**: [CONTRIBUTING.md](https://github.com/Graphula-io/graphula/blob/main/CONTRIBUTING.md)
